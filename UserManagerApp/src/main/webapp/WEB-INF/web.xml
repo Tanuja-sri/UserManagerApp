@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<web-app xmlns="https://jakarta.ee/xml/ns/jakartaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="
+         https://jakarta.ee/xml/ns/jakartaee
+         https://jakarta.ee/xml/ns/jakartaee/web-app_6_0.xsd"
+         version="6.0">
+
+    <display-name>User Manager Application</display-name>
+
+
+    <!-- Sign Up Servlet -->
+
+    <servlet>
+        <servlet-name>SignUpServlet</servlet-name>
+        <servlet-class>
+            com.codegnan.app.UserManagerApp.servlet.SignUpServlet
+        </servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SignUpServlet</servlet-name>
+        <url-pattern>/SignUpServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Sign In Servlet -->
+
+    <servlet>
+        <servlet-name>SignInServlet</servlet-name>
+        <servlet-class>
+            com.codegnan.app.UserManagerApp.servlet.SignInServlet
+        </servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>SignInServlet</servlet-name>
+        <url-pattern>/SignInServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Users List Servlet -->
+
+    <servlet>
+        <servlet-name>UsersListServlet</servlet-name>
+        <servlet-class>
+            com.codegnan.app.UserManagerApp.servlet.UsersListServlet
+        </servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>UsersListServlet</servlet-name>
+        <url-pattern>/UsersListServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Delete User Servlet -->
+
+    <servlet>
+        <servlet-name>DeleteUserServlet</servlet-name>
+        <servlet-class>
+            com.codegnan.app.UserManagerApp.servlet.DeleteUserServlet
+        </servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>DeleteUserServlet</servlet-name>
+        <url-pattern>/DeleteUserServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Change Password Servlet -->
+
+    <servlet>
+        <servlet-name>ChangePasswordServlet</servlet-name>
+        <servlet-class>
+            com.codegnan.app.UserManagerApp.servlet.ChangePasswordServlet
+        </servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>ChangePasswordServlet</servlet-name>
+        <url-pattern>/ChangePasswordServlet</url-pattern>
+    </servlet-mapping>
+
+
+    <!-- Welcome Page -->
+
+    <welcome-file-list>
+        <welcome-file>index.html</welcome-file>
+    </welcome-file-list>
+
+</web-app>
